@@ -48,8 +48,11 @@ class ReviewToolWindow(private val project: Project) {
         val row = table.selectedRow.takeIf { it >= 0 } ?: return
         val finding = findings[row]
         val basePath = project.basePath ?: return
-        val vf = LocalFileSystem.getInstance().findFileByPath("$basePath/${finding.file}") ?: return
-        FileEditorManager.getInstance(project).openFile(vf, true)
+        val vf = com.intellij.openapi.vfs.LocalFileSystem.getInstance()
+            .findFileByPath("$basePath/${finding.file}") ?: return
+        com.intellij.openapi.fileEditor.OpenFileDescriptor(
+            project, vf, (finding.line - 1).coerceAtLeast(0), 0
+        ).navigate(true)
     }
 
     private inner class FindingsTableModel : AbstractTableModel() {
