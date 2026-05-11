@@ -4,13 +4,35 @@
     <vendor email="support@alignai.example" url="https://alignai.example">AlignAI</vendor>
 
     <description><![CDATA[
-        AI code review driven by your project's CLAUDE.md or AGENTS.md.
-        Uses your own Anthropic API key (BYOK).
+        <h2>AlignAI — AI code review driven by your project rules</h2>
+        <p>AlignAI reads your project's <code>CLAUDE.md</code>, <code>AGENTS.md</code>,
+        or a custom rule file, then asks Claude to review the current file or git diff
+        strictly against those rules. Cursor's rule-driven workflow, finally available
+        in JetBrains IDEs.</p>
+        <h3>Features</h3>
+        <ul>
+            <li><b>Review Current File</b> — right-click any file to get rule-aware findings.</li>
+            <li><b>Review Git Diff</b> — surface violations in your uncommitted changes before commit.</li>
+            <li><b>Project rules</b> — auto-detects CLAUDE.md / AGENTS.md, or set a custom path.</li>
+            <li><b>Bring Your Own Key</b> — uses your Anthropic API key, stored encrypted in IDE Credentials.</li>
+            <li><b>Prompt caching</b> — rule text is cached server-side to keep your API spend low.</li>
+        </ul>
+        <h3>Setup</h3>
+        <ol>
+            <li>Open <i>Settings → Tools → AlignAI</i> and paste your Anthropic API key.</li>
+            <li>Drop a <code>CLAUDE.md</code> with your rules in your project root.</li>
+            <li>Right-click any file → <i>AlignAI: Review Current File</i>.</li>
+        </ol>
     ]]></description>
 
     <change-notes><![CDATA[
-        <h3>0.1.0</h3>
-        <ul><li>Initial MVP release.</li></ul>
+        <h3>0.1.0 — Initial release</h3>
+        <ul>
+            <li>Review Current File and Review Git Diff actions.</li>
+            <li>CLAUDE.md / AGENTS.md auto-detection + custom override path.</li>
+            <li>Tool window with findings table and double-click navigation.</li>
+            <li>Settings page with API key, model, and rule path.</li>
+        </ul>
     ]]></change-notes>
 
     <depends>com.intellij.modules.platform</depends>
