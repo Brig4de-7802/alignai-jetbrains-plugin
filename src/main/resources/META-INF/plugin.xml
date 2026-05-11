@@ -16,6 +16,16 @@
     <depends>com.intellij.modules.platform</depends>
     <depends optional="true" config-file="alignai-git.xml">Git4Idea</depends>
 
+    <actions>
+        <action id="AlignAI.ReviewFile"
+                class="com.alignai.actions.ReviewFileAction"
+                text="AlignAI: Review Current File"
+                description="Run AI review on the current file using project rules">
+            <add-to-group group-id="EditorPopupMenu" anchor="last"/>
+            <add-to-group group-id="ProjectViewPopupMenu" anchor="last"/>
+        </action>
+    </actions>
+
     <extensions defaultExtensionNs="com.intellij">
         <applicationConfigurable
             parentId="tools"
