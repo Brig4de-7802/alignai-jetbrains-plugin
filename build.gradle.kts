@@ -21,6 +21,7 @@ dependencies {
             providers.gradleProperty("platformVersion")
         )
         bundledPlugin("Git4Idea")
+        instrumentationTools()
         testFramework(TestFrameworkType.Platform)
     }
     implementation("org.jetbrains.kotlinx:kotlinx-serialization-json:1.7.3")
@@ -43,6 +44,6 @@ intellijPlatform {
     pluginVerification { ides { recommended() } }
 }
 
-kotlin { jvmToolchain(17) }
+kotlin { jvmToolchain(21) }
 
 tasks.test { useJUnitPlatform() }

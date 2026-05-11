@@ -1,0 +1,22 @@
+<idea-plugin>
+    <id>com.alignai.review</id>
+    <name>AlignAI</name>
+    <vendor email="support@alignai.example" url="https://alignai.example">AlignAI</vendor>
+
+    <description><![CDATA[
+        AI code review driven by your project's CLAUDE.md or AGENTS.md.
+        Uses your own Anthropic API key (BYOK).
+    ]]></description>
+
+    <change-notes><![CDATA[
+        <h3>0.1.0</h3>
+        <ul><li>Initial MVP release.</li></ul>
+    ]]></change-notes>
+
+    <depends>com.intellij.modules.platform</depends>
+    <depends optional="true" config-file="alignai-git.xml">Git4Idea</depends>
+
+    <extensions defaultExtensionNs="com.intellij">
+        <!-- Tool window, settings, action group registrations added in later tasks -->
+    </extensions>
+</idea-plugin>
