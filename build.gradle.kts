@@ -22,6 +22,7 @@ dependencies {
         )
         bundledPlugin("Git4Idea")
         instrumentationTools()
+        pluginVerifier()
         testFramework(TestFrameworkType.Platform)
     }
     implementation("org.jetbrains.kotlinx:kotlinx-serialization-json:1.7.3")

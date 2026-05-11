@@ -2,12 +2,12 @@ package com.alignai.infra
 
 import com.intellij.credentialStore.CredentialAttributes
 import com.intellij.credentialStore.Credentials
+import com.intellij.credentialStore.generateServiceName
 import com.intellij.ide.passwordSafe.PasswordSafe
 
 class CredentialsService {
     private val attributes = CredentialAttributes(
-        serviceName = "AlignAI",
-        userName = "anthropic-api-key"
+        generateServiceName("AlignAI", "anthropic-api-key")
     )
 
     fun saveApiKey(key: String) {
