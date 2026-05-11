@@ -22,5 +22,12 @@
             instance="com.alignai.settings.AlignAiSettingsConfigurable"
             id="com.alignai.settings"
             displayName="AlignAI"/>
+        <toolWindow
+            id="AlignAI"
+            anchor="bottom"
+            secondary="false"
+            icon="/META-INF/pluginIcon.svg"
+            factoryClass="com.alignai.ui.ReviewToolWindowFactory"/>
+        <projectService serviceImplementation="com.alignai.ui.ReviewToolWindowHolder"/>
     </extensions>
 </idea-plugin>
