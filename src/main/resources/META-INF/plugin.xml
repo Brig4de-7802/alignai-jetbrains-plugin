@@ -17,6 +17,10 @@
     <depends optional="true" config-file="alignai-git.xml">Git4Idea</depends>
 
     <extensions defaultExtensionNs="com.intellij">
-        <!-- Tool window, settings, action group registrations added in later tasks -->
+        <applicationConfigurable
+            parentId="tools"
+            instance="com.alignai.settings.AlignAiSettingsConfigurable"
+            id="com.alignai.settings"
+            displayName="AlignAI"/>
     </extensions>
 </idea-plugin>
