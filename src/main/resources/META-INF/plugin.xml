@@ -1,7 +1,7 @@
 <idea-plugin>
     <id>com.alignai.review</id>
     <name>AlignAI</name>
-    <vendor email="support@alignai.example" url="https://alignai.example">AlignAI</vendor>
+    <vendor email="ajpdtpdtpmtpatwapmp@gmail.com" url="https://github.com/Brig4de-7802/alignai-jetbrains-plugin">AlignAI</vendor>
 
     <description><![CDATA[
         <h2>AlignAI — AI code review driven by your project rules</h2>
@@ -23,6 +23,11 @@
             <li>Drop a <code>CLAUDE.md</code> with your rules in your project root.</li>
             <li>Right-click any file → <i>AlignAI: Review Current File</i>.</li>
         </ol>
+        <h3>Support</h3>
+        <p>Issues and feature requests:
+        <a href="https://github.com/Brig4de-7802/alignai-jetbrains-plugin/issues">GitHub Issues</a>.
+        Privacy policy:
+        <a href="https://github.com/Brig4de-7802/alignai-jetbrains-plugin/blob/main/docs/marketplace/privacy-policy.md">here</a>.</p>
     ]]></description>
 
     <change-notes><![CDATA[

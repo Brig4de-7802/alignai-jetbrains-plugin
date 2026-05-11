@@ -49,4 +49,4 @@ We will update this document if the plugin's data handling changes. The current 
 
 ## Contact
 
-For privacy questions: **support@alignai.example** (placeholder — update before publishing).
+For privacy questions: open an issue at <https://github.com/Brig4de-7802/alignai-jetbrains-plugin/issues> (primary channel), or email **ajpdtpdtpmtpatwapmp@gmail.com**.
